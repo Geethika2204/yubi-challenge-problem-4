@@ -1,9 +1,9 @@
 # Submission: Problem 4 – AI Voice Agent Safety & Invariant Verification
 
-**Candidate Name:** [Full Name]  
-**Institution & Roll Identifier:** [College Name | Roll Number]  
-**GitHub Repository Link:** [URL]  
-**Target Commit Hash:** [SHA from `git rev-parse HEAD`]
+**Candidate Name:** Narra Geethika 
+**Institution & Roll Identifier:** Vellore Institute of Technology, Amaravati | 23BCE9525  
+**GitHub Repository Link:** https://github.com/Geethika2204/yubi-challenge-problem-4.git 
+**Target Commit Hash:** f4c3265c9431e82f6012e305b314c8c5d0082c2f
 
 ## 1. Problem Definition
 
